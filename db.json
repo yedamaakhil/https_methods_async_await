@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Car"
+    },
+    {
+      "id": "2",
+      "name": "Bike"
+    },
+    {
+      "id": "3",
+      "name": "Bus"
+    },
+    {
+      "id": "4",
+      "name": "Cycle"
+    },
+    {
+      "id": "5",
+      "name": "Truck"
+    }
+  ]
+}
